@@ -3,6 +3,9 @@
 // ============================================
 
 document.addEventListener('DOMContentLoaded', () => {
+    // 初始化视频背景
+    const videoBg = new VideoBackground(CONFIG);
+    
     // 初始化粒子系统
     const particleSystem = new ParticleSystem();
     
@@ -10,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const timeline = new Timeline(CONFIG);
     const musicPlayer = new MusicPlayer(CONFIG);
     const gallery = new Gallery(CONFIG);
+    const guestbook = new Guestbook(CONFIG);
     const surprise = new Surprise(CONFIG, particleSystem);
     
     // 初始化主程序
