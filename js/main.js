@@ -109,6 +109,17 @@ class LoveApp {
     }
     
     updateTogetherDays() {
+        // 优先使用配置中的天数（适用于网恋等特殊情况）
+        const configDays = this.config.couple?.daysTogether;
+        if (configDays) {
+            const dateDisplay = document.querySelector('.date-display');
+            if (dateDisplay) {
+                dateDisplay.textContent = `我们在一起 ${configDays} 天啦 💕`;
+            }
+            return;
+        }
+        
+        // 否则自动计算
         const togetherSince = this.config.couple?.togetherSince;
         if (!togetherSince) return;
         

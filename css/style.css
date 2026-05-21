@@ -804,6 +804,36 @@ body {
     z-index: 1;
 }
 
+/* 网恋专属样式 */
+.online-love-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #FF6B9D, #9B59B6);
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    animation: pulse 2s infinite;
+}
+
+.distance-display {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 1rem 2rem;
+    margin-top: 1.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    color: var(--rose-pink);
+    box-shadow: var(--shadow-soft);
+}
+
+.distance-display .icon {
+    font-size: 1.5rem;
+}
+
 /* 留言板 */
 .guestbook-section {
     background: linear-gradient(135deg, rgba(255,107,157,0.05) 0%, rgba(155,89,182,0.05) 100%);
